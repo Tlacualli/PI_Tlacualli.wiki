@@ -6,6 +6,7 @@
 #### Composer in linux notes:
 ##### In case there is an error on composer install, use the following commands:
 sudo apt-get install php-mbstring
+
 sudo apt-get install php-xml
 
 ## Clonning this repository
